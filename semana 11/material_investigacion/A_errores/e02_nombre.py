@@ -12,4 +12,9 @@ SALIDA ESPERADA
 precio = 1500
 cantidad = 3
 total = precio * cantidad
-print("Total:", totl)
+print("Total:", total)
+
+#1) Mensaje de error: NameError: name 'totl' is not defined. Did you mean: 'total'?
+#2) Clasificación: este es un NameError, este es un error la escritura de la palabra total, se escribió sin la letra lo que causó un error
+#de escritura de la variable dentro del print 
+#3) Corregido, sale como 4500

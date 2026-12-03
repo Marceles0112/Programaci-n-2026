@@ -11,7 +11,11 @@ SALIDA ESPERADA
 """
 def calcular_promedio(a, b, c):
     promedio = (a + b + c) / 3
-
+    return promedio
 
 resultado = calcular_promedio(80, 90, 70)
 print("Promedio:", resultado)
+
+#1) Mensaje de error: Promedio: None
+#2) Clasificación: Error lógico, ya que en la función calcular_promedio está incompleta y no tiene un return
+#3) Corregido, sale como: Promedio: 80.0

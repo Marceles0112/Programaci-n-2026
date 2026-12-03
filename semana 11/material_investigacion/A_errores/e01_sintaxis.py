@@ -10,7 +10,11 @@ SALIDA ESPERADA
     Aprobado
 """
 nota = 85
-if nota >= 70
+if nota >= 70:
     print("Aprobado")
 else:
     print("Reprobado")
+
+#1) Mensaje de error: SyntaxError: expected ':'
+#2) Clasificación: este es un error de sintaxis (SyntaxErrorS), y la causa es que hace falta agregar los dos puntos a la par del 70 
+#3) Corregido, sale como Aprobado

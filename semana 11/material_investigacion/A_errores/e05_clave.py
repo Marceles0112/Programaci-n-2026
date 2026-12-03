@@ -12,4 +12,11 @@ SALIDA ESPERADA
 """
 estudiante = {"nombre": "Luis", "edad": 18, "grupo": "B"}
 print("Nombre:", estudiante["nombre"])
-print("Grupo:", estudiante["Grupo"])
+print("Grupo:", estudiante["grupo"])
+
+#1) Mensaje de error: KeyError: 'Grupo'
+#2) Clasificación: este es un KeyError, es un error en el print de la linea 15, ya que se escribió Grupo
+# con mayúscula, y en el diccionario (linea 13) esa misma palabra se encuentra escrita con minúscula (grupo)
+#3) Corregido, sale como: 
+# Nombre: Luis
+# Grupo: B

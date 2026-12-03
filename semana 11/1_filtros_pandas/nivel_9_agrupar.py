@@ -17,9 +17,9 @@ from nivel_6_columna_nueva import notas_con_promedio
 def promedio_por_grupo(ruta):
     """Promedio de 'promedio' en cada grupo."""
     notas = notas_con_promedio(ruta)    # cascada: nivel 6
-    # su código aquí
-    return None
+    promedio_grupo = notas.groupby("grupo")["promedio"].mean() #se busca en notas.csv la columna promedio y se calcula el promedio por grupo con groupbyque se usan con pandas para agrupar datos
+    return promedio_grupo
 
 
 if __name__ == "__main__":
-    print(promedio_por_grupo("notas.csv").round(2))
+    print(promedio_por_grupo("semana 11/notas.csv").round(2))

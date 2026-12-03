@@ -19,10 +19,11 @@ from nivel_5_funcion_cargar import cargar_notas
 def notas_con_promedio(ruta):
     """Notas con la columna 'promedio'."""
     notas = cargar_notas(ruta)    # cascada: usamos la función del nivel 5
-    # su código aquí
+    promedio = notas[["tarea", "practica", "proyecto", "examen"]].mean(axis=1)
+    notas["promedio"] = promedio
     return notas
 
 
 if __name__ == "__main__":
-    notas = notas_con_promedio("notas.csv")
+    notas = notas_con_promedio("semana 11/notas.csv")
     print(notas[["nombre", "promedio"]].head(3))

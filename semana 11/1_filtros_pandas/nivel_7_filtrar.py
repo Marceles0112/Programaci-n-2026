@@ -18,10 +18,10 @@ from nivel_6_columna_nueva import notas_con_promedio
 def aprobados(ruta, minimo):
     """Estudiantes con promedio mayor o igual que 'minimo'."""
     notas = notas_con_promedio(ruta)    # cascada: nivel 6
-    # su código aquí
-    return notas
+    filtro_notas = notas[notas["promedio"] >= minimo ] #esto es una condición para calcular el mímimo de notas según el prmedio
+    return filtro_notas
 
 
 if __name__ == "__main__":
-    resultado = aprobados("notas.csv", 70)
+    resultado = aprobados("semana 11/notas.csv", 70)
     print("Estudiantes:", len(resultado))

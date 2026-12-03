@@ -18,7 +18,7 @@ def contar_aprobados_nativo(filas: list, minimo: float) -> int:
 
 def contar_aprobados_pandas(df: pd.DataFrame, minimo: float) -> int:
     """TODO: haga lo mismo con Pandas, en una sola línea."""
-    return 0
+    return len(df[df["promedio"] >= minimo]) #este filtro devuelve las filas que complen con la condición del promedio y mínimo, luego se calcula la langitud de las filas que si cumplen para dar un resultado
 
 
 # --- Ejercicio B: de Pandas a Python nativo ----------------------------
@@ -30,4 +30,9 @@ def promedio_examen_pandas(df: pd.DataFrame) -> float:
 def promedio_examen_nativo(filas: list) -> float:
     """TODO: haga lo mismo con un ciclo for y un acumulador.
     'filas' es una lista de diccionarios con la clave 'examen'."""
-    return 0.0
+    acumulado = 0
+
+    if not filas: return 0.0
+    for fila in filas:
+        acumulado += fila["examen"]
+    return acumulado / len(filas)

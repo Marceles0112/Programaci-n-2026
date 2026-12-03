@@ -12,6 +12,11 @@ SALIDA ESPERADA
 notas = [70, 55, 90, 70, 40]
 aprobados = 0
 for nota in notas:
-    if nota > 70:
+    if nota >= 70:
         aprobados += 1
 print("Aprobados:", aprobados)
+
+#1) Mensaje de error: Aprobados: 1
+#2) Clasificación: Este es un error lógico, el error está en la condición if, ya que el programa 
+# solo está contando las notas mayores (<) a 70, por lo que no está contando las notas que son iguales a 70
+#3) Corregido, sale como: Aprobados: 3

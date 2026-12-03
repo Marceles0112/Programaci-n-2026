@@ -41,7 +41,7 @@ def _cargar_modulo(nombre, ruta):
 def _ejecutar(ruta):
     """Ejecuta un archivo de código suelto (niveles 1 a 4) y devuelve sus variables."""
     antes = os.getcwd()
-    os.chdir(BASE)
+    os.chdir(BASE.parent)
     try:
         with contextlib.redirect_stdout(io.StringIO()):
             return runpy.run_path(str(BASE / ruta), run_name="__main__")

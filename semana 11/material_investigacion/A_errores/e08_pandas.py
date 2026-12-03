@@ -17,5 +17,10 @@ notas = pd.DataFrame({
     "asistencia": [90, 70, 95, 85],
 })
 # Estudiantes con promedio mayor a 70 Y asistencia mayor a 80
-filtro = notas["promedio"] > 70 & notas["asistencia"] > 80
+filtro = (notas["promedio"] > 70) & (notas["asistencia"] > 80)
 print("Cantidad:", len(notas[filtro]))
+
+#1) Mensaje de error: ValueError: The truth value of a Series is ambiguous. Use a.empty, a.item(), a.any() or a.all().
+#2) Clasificación: ValueError, ya que en la línea 20, no se están utilizando los paréntesis 
+# para agrupar las condiciones
+#3) Corregido, sale como Cantidad: 2

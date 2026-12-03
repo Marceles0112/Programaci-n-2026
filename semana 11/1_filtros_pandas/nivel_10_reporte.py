@@ -25,12 +25,22 @@ from nivel_9_agrupar import promedio_por_grupo
 
 def generar_reporte(ruta):
     """Devuelve el diccionario con los cuatro datos del reporte."""
-    # su código aquí
-    return {}
+    riesgo_df = en_riesgo(ruta, 65, 80)
+    cargar_notas_df = cargar_notas(ruta)
+    aprobados_df = aprobados(ruta, 70) #Se obtienen los datos llamando a las funciones anteriores y se guardan en variables
+    #se arma el diccionario con los datos obtenidos
+    reporte = { 
+    "estudiantes": len(cargar_notas_df),
+    "aprobados": len(aprobados_df),
+    "en_riesgo": list(riesgo_df["nombre"]),
+    "promedio_por_grupo": promedio_por_grupo(ruta).round(2).to_dict()
+    } 
+    return(reporte)
+
 
 
 if __name__ == "__main__":
-    reporte = generar_reporte("notas.csv")
+    reporte = generar_reporte("semana 11/notas.csv")
     print("Estudiantes:", reporte["estudiantes"])
     print("Aprobados:", reporte["aprobados"])
     print("En riesgo:", ", ".join(reporte["en_riesgo"]))
