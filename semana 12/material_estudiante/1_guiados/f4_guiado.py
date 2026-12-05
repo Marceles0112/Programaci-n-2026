@@ -16,4 +16,23 @@ Compruebe: python verificar.py g4
 """
 
 # Escriba TODO su código debajo de esta línea
+import pandas as pd
 
+from pathlib import Path
+
+RUTA = Path(__file__).parent / "nacimientos_defunciones.csv"
+
+datos = pd.read_csv(RUTA)
+
+filtro = (datos["Año"] >= 1990) & (datos["Año"] >= 1999)
+noventas = datos[filtro]
+
+filtro = (datos["Nacimientos"] > 80000) | (datos["Defunciones"] > 25000)
+extremos = datos[filtro]
+
+filtro = datos["Año"].between(1970, 1979)
+setentas = datos[filtro]
+
+print("Datos de los años 1990 a 1999:", noventas)
+print("Datos con más de 80000 nacimientos o más de 25000 defunciones:", extremos)
+print("Datos de los años 1970 a 1979:", setentas)

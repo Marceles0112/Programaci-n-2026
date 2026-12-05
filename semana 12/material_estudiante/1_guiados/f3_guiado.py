@@ -15,4 +15,23 @@ Compruebe: python verificar.py g3
 """
 
 # Escriba TODO su código debajo de esta línea
+import pandas as pd
+
+from pathlib import Path
+
+RUTA = Path(__file__).parent / "nacimientos_defunciones.csv"
+
+datos = pd.read_csv(RUTA)
+
+filtro = datos["Año"] >= 2010 #Se crea un vector booleano o condicional
+
+desde_2010 = datos(filtro)
+
+filtro = datos["Nacimientos"] > 80000
+muchos_nacimientos = datos[filtro]
+
+print("Datos 2010 adelante:", desde_2010)
+print("Cantidad de filas desde 2010:", len(desde_2010))
+print("Datos con más de 80000 nacimientos:", muchos_nacimientos)
+print("Cantidad de filas con más de 80000 nacimientos:", len(muchos_nacimientos))
 

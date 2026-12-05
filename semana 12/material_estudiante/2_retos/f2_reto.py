@@ -17,4 +17,26 @@ Compruebe: python verificar.py r2
 """
 
 # Escriba TODO su código debajo de esta línea
+import pandas as pd
 
+from pathlib import Path
+
+RUTA = Path(__file__).parent / "nacimientos_defunciones.csv"
+
+datos = pd.read_csv(RUTA)
+
+filtro = ["Año", "Defunciones"]
+
+defunciones = datos[filtro]
+total_defunciones = defunciones["Defunciones"].sum()
+promedio_defunciones = defunciones["Defunciones"].mean()
+max_defunciones = defunciones["Defunciones"].max()
+min_defunciones = defunciones["Defunciones"].min()
+
+print(f"\nTotal de defunciones: {total_defunciones}")
+print("-" * 50)
+print(f"\nPromedio de defunciones: {promedio_defunciones:.2f}")
+print("-" * 50)
+print(f"\nCantidad maxima de defunciones: {max_defunciones}")
+print("-" * 50)
+print(f"\nCantidad minima de defunciones: {min_defunciones}")
