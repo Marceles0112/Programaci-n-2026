@@ -18,4 +18,37 @@ Compruebe: python verificar.py r5
 """
 
 # Escriba TODO su código debajo de esta línea
+import pandas as pd
+
+from pathlib import Path
+
+def cargadatos(archivo = "nacimientos_defunciones.csv"):
+  RUTA = Path(__file__).parent / "nacimientos_defunciones.csv"
+  datos = pd.read_csv(RUTA)
+  return datos
+
+datos = cargadatos()
+datos["Razon"] = datos ["Nacimientos"] / datos["Defunciones"] #se crea una nueva columna llamada Razon
+print("\n Datos de nacimientos en Costa Rica")
+print(datos.head())
+
+filtro = datos ["Razon"] < 2
+columnas = ["Año", "Razon"]
+pocos = datos.loc[filtro, columnas]
+print(" " * 50)
+print(f"\n Años con razon menor a 2:\n{pocos}")
+
+filtro = datos["Nacimientos"].nlargest(5).index
+top5 = datos.loc[filtro]
+ordenados = top5.sort_values("Nacimientos", ascending=False)
+print(" " * 50)
+print(f"\n Los 5 años con más nacimientos:\n{ordenados [["Año", "Nacimientos"]].head()}")
+
+datos = cargadatos()
+datos["saldo"] = datos ["Nacimientos"] - datos["Defunciones"]
+anio_menor_saldo = datos.loc[datos["saldo"].idxmin()]
+print(" " * 50)
+print(f"El año con menor saldo es: {anio_menor_saldo["Año"]}, con un saldo de: {anio_menor_saldo["saldo"]:,.0f}")
+
+
 
