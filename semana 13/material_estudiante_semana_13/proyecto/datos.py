@@ -36,3 +36,31 @@ Compruebe: python verificar.py datos
 """
 
 # Escriba TODO su código debajo de esta línea
+from pathlib import Path
+
+import pandas as pd
+
+RUTA = Path(__file__).parent / "nacimientos_defunciones.csv"
+
+def cargar_datos(ruta):
+     try:
+          datos = pd.read_csv(ruta)
+          return datos
+     except FileNotFoundError:
+          print(f"No se encontró el archivo {ruta}")
+          return None
+
+def agregar_saldo(df):
+     if not df is None:
+          df["Saldo"] = df["Nacimientos"] - df["Defunciones"]
+     return df
+
+def preparar_datos():
+     datos = cargar_datos(RUTA)
+     datos = agregar_saldo(datos)
+     return datos
+     
+if __name__ == "__main__":
+     print("Este es datos.py: la única puerta de entrada a los datos")
+     print(preparar_datos())
+     cargar_datos("archivo_no_existe")

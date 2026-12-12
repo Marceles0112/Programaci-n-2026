@@ -34,3 +34,76 @@ Compruebe: python verificar.py app
 """
 
 # Escriba TODO su código debajo de esta línea
+import matplotlib.pyplot as plt
+
+from datos import preparar_datos
+
+from analisis import (resumen, filtrar_periodo, saldo_menor_limite, anios_record, mi_pregunta)
+
+from graficos import graficar_tendencias
+
+def main():
+   df = preparar_datos()
+   if df is None:
+      input("NO puedo analizar, no se cargaro los datos... Enter salir")
+      return
+   else:
+      while True:
+         print("\n---- SISTEMA DE ANÁLISIS DE NACIMIENTOS Y DEFUNCIONES ----")
+         print("1 - Resumen general")
+         print("2 - Ver un periodo")
+         print("3 - Años con saldo menor que un límite")
+         print("4 - Año récord de nacimientos y de defunciones")
+         print("5 - Mi pregunta")
+         print("6 - Gráfico de tendencia")
+         print("7 - Gráfico de un periodo")
+         print("0 - Salir")
+         opcion = input("Ingrese una opción: ")
+         
+         if opcion == "1":
+            data = resumen(df)
+            for indicador, valor in data.items():
+               print(f"Indicador {indicador}: {valor:,.0f}")   
+         elif opcion == "2":
+            try:
+               inicio = int(input("Ingrese el año inicial: "))
+               fin = int(input("Ingrese el año final: "))
+            except ValueError:
+               print("Por favor, ingrese un número válido para los años.")
+               continue
+            print(filtrar_periodo(df, inicio, fin))
+         elif opcion == "3":
+            try:
+               limite = int(input("Cuál límite de saldo quiere consultar?: "))
+               resultado = saldo_menor_limite(df, limite)
+               if resultado.empty:
+                  print(f"No hay años con saldo menor que {limite}.")
+               else:
+                  print(resultado)
+            except ValueError:
+               print("Por favor, ingrese un número válido para el límite.")
+         elif opcion == "4":
+            mayor_nacimientos, mayor_defunciones, menor_nacimientos, menor_defunciones = anios_record(df)
+            print(f"Año con mayor nacimientos: {mayor_nacimientos}")
+            print(f"Año con mayor defunciones: {mayor_defunciones}")
+            print(f"Año con menor nacimientos: {menor_nacimientos}")
+            print(f"Año con menor defunciones: {menor_defunciones}")
+         elif opcion == "5":
+            print("Pregunta: ¿Cuál es el año con el mismo número de nacimientos y defunciones?")
+            anios = mi_pregunta(df)
+            if not anios:
+               print("No hay años con el mismo número de nacimientos y defunciones.")
+            else:
+               print(f"Años con el mismo número de nacimientos y defunciones: {anios}")
+         elif opcion == "6":
+            graficar_tendencias(df)   
+            plt.show()
+         elif opcion == "7":
+            pass
+         elif opcion == "0":
+            input("Saliendo del programa... Presione Enter para continuar")
+            break
+         else:
+            print("Opción no válida. Por favor, elija una opción del 0 al 7.")
+if __name__ == "__main__":
+   main()
