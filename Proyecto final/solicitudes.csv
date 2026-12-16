@@ -1,0 +1,260 @@
+﻿ID;Nombre;Tipo de permiso;Fecha de inicio;Fecha de fin;Motivo;ID de solicitud;Departamento;Fecha de solicitud;Modalidad;Horas solicitadas;Estado;Año;Días hábiles solicitados;Días de ausencia;Días rebajados;Situación
+COL-003;Diana Quesada González;Permiso con goce salarial;08/01/2025;09/01/2025;Nacimiento de hijo(a);SOL-0001;Operaciones;05/01/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-010;Isamar Bonilla Chacón;Vacaciones;09/01/2025;14/01/2025;Descanso personal;SOL-0002;Contabilidad;20/11/2024;Días completos;;Aprobada;2025;4,0;4,0;3,2;Disfrutada
+COL-006;Catalina Polini García;Permiso con goce salarial;29/01/2025;29/01/2025;Trámite bancario;SOL-0003;Servicio al cliente;25/01/2025;Por horas;1;Aprobada;2025;0,13;0,13;0,0;Disfrutada
+COL-003;Diana Quesada González;Vacaciones;12/02/2025;12/02/2025;Viaje familiar;SOL-0004;Operaciones;21/01/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-004;Becky Redondo López;Permiso con goce salarial;18/02/2025;18/02/2025;Cita médica de familiar;SOL-0005;Ventas;03/02/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-003;Diana Quesada González;Permiso sin goce salarial;19/02/2025;19/02/2025;Asuntos personales;SOL-0006;Operaciones;14/02/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Vacaciones;19/02/2025;20/02/2025;Descanso personal;SOL-0007;Ventas;24/12/2024;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-012;Paula Alpízar Salazar;Permiso con goce salarial;20/02/2025;20/02/2025;Trámite legal;SOL-0008;Servicio al cliente;05/02/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-020;Steicy Morales Segura;Incapacidad;20/02/2025;05/03/2025;Lesión deportiva;SOL-0009;Contabilidad;22/02/2025;Días completos;;Aprobada;2025;10,0;10,0;0,0;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Permiso con goce salarial;21/02/2025;21/02/2025;Reunión en centro educativo;SOL-0010;Servicio al cliente;15/02/2025;Por horas;1;Aprobada;2025;0,13;0,13;0,0;Disfrutada
+COL-002;Karla Jiménez Rojas;Vacaciones;24/02/2025;25/02/2025;Descanso personal;SOL-0011;Contabilidad;31/01/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Vacaciones;24/02/2025;24/02/2025;Viaje familiar;SOL-0012;Servicio al cliente;29/01/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-002;Karla Jiménez Rojas;Permiso con goce salarial;03/03/2025;03/03/2025;Cita odontológica;SOL-0013;Contabilidad;27/02/2025;Por horas;4;Aprobada;2025;0,5;0,5;0,3;Disfrutada
+COL-006;Catalina Polini García;Permiso con goce salarial;04/03/2025;04/03/2025;Cita odontológica;SOL-0014;Servicio al cliente;03/03/2025;Por horas;2;Aprobada;2025;0,25;0,25;0,0;Disfrutada
+COL-017;Rodrigo Ruíz Viales;Permiso con goce salarial;04/03/2025;04/03/2025;Trámite en institución pública;SOL-0015;TI;25/02/2025;Por horas;4;Aprobada;2025;0,5;0,5;0,3;Disfrutada
+COL-006;Catalina Polini García;Permiso sin goce salarial;06/03/2025;07/03/2025;Asuntos personales;SOL-0016;Servicio al cliente;27/02/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-002;Karla Jiménez Rojas;Permiso con goce salarial;10/03/2025;10/03/2025;Cita médica de familiar;SOL-0017;Contabilidad;23/02/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-011;Steve López Segura;Permiso con goce salarial;17/03/2025;19/03/2025;Matrimonio;SOL-0018;TI;04/03/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-012;Paula Alpízar Salazar;Vacaciones;20/03/2025;20/03/2025;Cita médica;SOL-0019;Servicio al cliente;16/03/2025;Por horas;1;Aprobada;2025;0,13;0,13;0,0;Disfrutada
+COL-009;Elvis Kalnins Medina;Vacaciones;21/03/2025;21/03/2025;Asuntos familiares;SOL-0020;Ventas;05/02/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-006;Catalina Polini García;Permiso con goce salarial;24/03/2025;24/03/2025;Cita médica;SOL-0021;Servicio al cliente;21/03/2025;Por horas;2;Aprobada;2025;0,25;0,25;0,0;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Vacaciones;24/03/2025;26/03/2025;Descanso personal;SOL-0022;Servicio al cliente;25/02/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Permiso con goce salarial;26/03/2025;26/03/2025;Reunión en centro educativo;SOL-0023;Operaciones;22/03/2025;Por horas;3;Aprobada;2025;0,38;0,38;0,0;Disfrutada
+COL-011;Steve López Segura;Permiso con goce salarial;28/03/2025;28/03/2025;Trámite bancario;SOL-0024;TI;22/03/2025;Por horas;1;Aprobada;2025;0,13;0,13;0,0;Disfrutada
+COL-005;Kristel Sandí Soto;Vacaciones;31/03/2025;04/04/2025;Descanso personal;SOL-0025;TI;13/03/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-011;Steve López Segura;Incapacidad;02/04/2025;07/04/2025;Gastroenteritis;SOL-0026;TI;02/04/2025;Días completos;;Aprobada;2025;4,0;4,0;0,0;Disfrutada
+COL-003;Diana Quesada González;Incapacidad;04/04/2025;09/04/2025;Lesión deportiva;SOL-0027;Operaciones;05/04/2025;Días completos;;Aprobada;2025;4,0;4,0;0,0;Disfrutada
+COL-004;Becky Redondo López;Permiso con goce salarial;07/04/2025;07/04/2025;Graduación;SOL-0028;Ventas;30/03/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-006;Catalina Polini García;Vacaciones;14/04/2025;22/04/2025;Semana Santa;SOL-0029;Servicio al cliente;17/03/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-007;Celeste Madrigal Vargas;Vacaciones;14/04/2025;22/04/2025;Semana Santa;SOL-0030;Operaciones;16/02/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-011;Steve López Segura;Permiso con goce salarial;14/04/2025;15/04/2025;Nacimiento de hijo(a);SOL-0031;TI;30/03/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;14/04/2025;16/04/2025;Semana Santa;SOL-0032;Operaciones;08/03/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Vacaciones;14/04/2025;16/04/2025;Semana Santa;SOL-0033;Ventas;23/02/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-020;Steicy Morales Segura;Vacaciones;14/04/2025;22/04/2025;Semana Santa;SOL-0034;Contabilidad;19/02/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-002;Karla Jiménez Rojas;Vacaciones;15/04/2025;23/04/2025;Semana Santa;SOL-0035;Contabilidad;21/02/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-011;Steve López Segura;Vacaciones;16/04/2025;24/04/2025;Semana Santa;SOL-0036;TI;15/02/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-014;Tamara Macias Villalobos;Vacaciones;16/04/2025;23/04/2025;Semana Santa;SOL-0037;Ventas;27/03/2025;Días completos;;Aprobada;2025;4,0;4,0;3,2;Disfrutada
+COL-004;Becky Redondo López;Vacaciones;21/04/2025;23/04/2025;Semana Santa;SOL-0038;Ventas;04/03/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-010;Isamar Bonilla Chacón;Permiso con goce salarial;21/04/2025;21/04/2025;Trámite legal;SOL-0039;Contabilidad;19/04/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-013;Mauricio Ramirez Arce;Vacaciones;21/04/2025;25/04/2025;Semana Santa;SOL-0040;Operaciones;13/03/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;21/04/2025;23/04/2025;Semana Santa;SOL-0041;Operaciones;29/03/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-012;Paula Alpízar Salazar;Permiso sin goce salarial;24/04/2025;25/04/2025;Trámite migratorio;SOL-0042;Servicio al cliente;17/04/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-003;Diana Quesada González;Permiso con goce salarial;25/04/2025;25/04/2025;Cita odontológica;SOL-0043;Operaciones;19/04/2025;Por horas;1;Aprobada;2025;0,13;0,13;0,0;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Incapacidad;28/04/2025;28/04/2025;Procedimiento menor;SOL-0044;Operaciones;30/04/2025;Días completos;;Aprobada;2025;1,0;1,0;0,0;Disfrutada
+COL-013;Mauricio Ramirez Arce;Permiso con goce salarial;08/05/2025;09/05/2025;Nacimiento de hijo(a);SOL-0045;Operaciones;27/04/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-003;Diana Quesada González;Permiso con goce salarial;19/05/2025;19/05/2025;Trámite bancario;SOL-0046;Operaciones;18/05/2025;Por horas;3;Aprobada;2025;0,38;0,38;0,0;Disfrutada
+COL-009;Elvis Kalnins Medina;Permiso con goce salarial;19/05/2025;19/05/2025;Graduación;SOL-0047;Ventas;12/05/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-006;Catalina Polini García;Permiso con goce salarial;22/05/2025;22/05/2025;Cita médica especializada;SOL-0048;Servicio al cliente;12/05/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso sin goce salarial;30/05/2025;30/05/2025;Asuntos personales;SOL-0049;Ventas;27/05/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Vacaciones;02/06/2025;02/06/2025;Cita odontológica;SOL-0050;Servicio al cliente;26/05/2025;Por horas;2;Aprobada;2025;0,25;0,25;0,0;Disfrutada
+COL-011;Steve López Segura;Vacaciones;18/06/2025;18/06/2025;Trámite bancario;SOL-0051;TI;11/06/2025;Por horas;2;Aprobada;2025;0,25;0,25;0,0;Disfrutada
+COL-012;Paula Alpízar Salazar;Permiso sin goce salarial;23/06/2025;24/06/2025;Asuntos personales;SOL-0052;Servicio al cliente;10/06/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-009;Elvis Kalnins Medina;Incapacidad;26/06/2025;09/07/2025;Gripe / influenza;SOL-0053;Ventas;26/06/2025;Días completos;;Aprobada;2025;10,0;10,0;0,0;Disfrutada
+COL-006;Catalina Polini García;Permiso con goce salarial;30/06/2025;30/06/2025;Cita odontológica;SOL-0054;Servicio al cliente;29/06/2025;Por horas;3;Aprobada;2025;0,38;0,38;0,0;Disfrutada
+COL-007;Celeste Madrigal Vargas;Permiso con goce salarial;02/07/2025;04/07/2025;Matrimonio;SOL-0055;Operaciones;28/06/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso con goce salarial;02/07/2025;02/07/2025;Cita médica especializada;SOL-0056;Ventas;19/06/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;03/07/2025;09/07/2025;Vacaciones de medio año;SOL-0057;Operaciones;06/05/2025;Días completos;;Rechazada;2025;5,0;0,0;0,0;No aplica
+COL-010;Isamar Bonilla Chacón;Incapacidad;04/07/2025;10/07/2025;Gripe / influenza;SOL-0058;Contabilidad;04/07/2025;Días completos;;Aprobada;2025;5,0;5,0;0,0;Disfrutada
+COL-012;Paula Alpízar Salazar;Incapacidad;07/07/2025;15/07/2025;Dolor lumbar;SOL-0059;Servicio al cliente;09/07/2025;Días completos;;Aprobada;2025;7,0;7,0;0,0;Disfrutada
+COL-014;Tamara Macias Villalobos;Vacaciones;10/07/2025;17/07/2025;Vacaciones de medio año;SOL-0060;Ventas;15/05/2025;Días completos;;Aprobada;2025;6,0;6,0;4,8;Disfrutada
+COL-004;Becky Redondo López;Vacaciones;11/07/2025;17/07/2025;Vacaciones de medio año;SOL-0061;Ventas;19/05/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-003;Diana Quesada González;Permiso con goce salarial;14/07/2025;16/07/2025;Duelo familiar;SOL-0062;Operaciones;12/07/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-006;Catalina Polini García;Vacaciones;14/07/2025;16/07/2025;Vacaciones de medio año;SOL-0063;Servicio al cliente;11/06/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-017;Rodrigo Ruíz Viales;Vacaciones;15/07/2025;24/07/2025;Vacaciones de medio año;SOL-0064;TI;11/06/2025;Días completos;;Aprobada;2025;8,0;8,0;6,4;Disfrutada
+COL-009;Elvis Kalnins Medina;Vacaciones;16/07/2025;22/07/2025;Vacaciones de medio año;SOL-0065;Ventas;11/06/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-013;Mauricio Ramirez Arce;Vacaciones;16/07/2025;18/07/2025;Descanso personal;SOL-0066;Operaciones;02/06/2025;Días completos;;Rechazada;2025;3,0;0,0;0,0;No aplica
+COL-019;Juan Carlos Fallas Araya;Vacaciones;17/07/2025;29/07/2025;Vacaciones de medio año;SOL-0067;Ventas;26/06/2025;Días completos;;Aprobada;2025;8,0;8,0;6,4;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Permiso sin goce salarial;21/07/2025;21/07/2025;Viaje familiar extendido;SOL-0068;Servicio al cliente;11/07/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-012;Paula Alpízar Salazar;Incapacidad;24/07/2025;07/08/2025;Gripe / influenza;SOL-0069;Servicio al cliente;24/07/2025;Días completos;;Aprobada;2025;10,0;10,0;0,0;Disfrutada
+COL-002;Karla Jiménez Rojas;Permiso con goce salarial;28/07/2025;29/07/2025;Nacimiento de hijo(a);SOL-0070;Contabilidad;20/07/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-020;Steicy Morales Segura;Vacaciones;28/07/2025;29/07/2025;Viaje familiar;SOL-0071;Contabilidad;03/06/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-006;Catalina Polini García;Permiso con goce salarial;29/07/2025;29/07/2025;Graduación;SOL-0072;Servicio al cliente;15/07/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-003;Diana Quesada González;Permiso con goce salarial;30/07/2025;30/07/2025;Trámite legal;SOL-0073;Operaciones;22/07/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-014;Tamara Macias Villalobos;Incapacidad;01/08/2025;04/08/2025;Gripe / influenza;SOL-0074;Ventas;02/08/2025;Días completos;;Aprobada;2025;2,0;2,0;0,0;Disfrutada
+COL-012;Paula Alpízar Salazar;Permiso con goce salarial;08/08/2025;08/08/2025;Reunión en centro educativo;SOL-0075;Servicio al cliente;05/08/2025;Por horas;5;Aprobada;2025;0,63;0,63;0,3;Disfrutada
+COL-020;Steicy Morales Segura;Incapacidad;08/08/2025;12/08/2025;Procedimiento menor;SOL-0076;Contabilidad;08/08/2025;Días completos;;Aprobada;2025;3,0;3,0;0,0;Disfrutada
+COL-001;Guido Alvarado Castro;Incapacidad;12/08/2025;19/08/2025;Lesión deportiva;SOL-0077;Administrativo;13/08/2025;Días completos;;Aprobada;2025;5,0;5,0;0,0;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Vacaciones;12/08/2025;20/08/2025;Descanso personal;SOL-0078;Servicio al cliente;09/07/2025;Días completos;;Aprobada;2025;6,0;6,0;4,8;Disfrutada
+COL-022;Lucia Bonilla Trejos;Vacaciones;13/08/2025;19/08/2025;Descanso personal;SOL-0079;Servicio al cliente;14/06/2025;Días completos;;Aprobada;2025;4,0;4,0;3,2;Disfrutada
+COL-012;Paula Alpízar Salazar;Incapacidad;14/08/2025;20/08/2025;Infección respiratoria;SOL-0080;Servicio al cliente;16/08/2025;Días completos;;Aprobada;2025;4,0;4,0;0,0;Disfrutada
+COL-020;Steicy Morales Segura;Vacaciones;14/08/2025;19/08/2025;Descanso personal;SOL-0081;Contabilidad;08/07/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-010;Isamar Bonilla Chacón;Vacaciones;18/08/2025;21/08/2025;Descanso personal;SOL-0082;Contabilidad;02/07/2025;Días completos;;Aprobada;2025;4,0;4,0;3,2;Disfrutada
+COL-011;Steve López Segura;Vacaciones;18/08/2025;20/08/2025;Descanso personal;SOL-0083;TI;15/07/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-006;Catalina Polini García;Permiso sin goce salarial;25/08/2025;26/08/2025;Trámite migratorio;SOL-0084;Servicio al cliente;17/08/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-009;Elvis Kalnins Medina;Permiso con goce salarial;25/08/2025;25/08/2025;Trámite legal;SOL-0085;Ventas;13/08/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-014;Tamara Macias Villalobos;Incapacidad;25/08/2025;26/08/2025;Lesión deportiva;SOL-0086;Ventas;26/08/2025;Días completos;;Aprobada;2025;2,0;2,0;0,0;Disfrutada
+COL-009;Elvis Kalnins Medina;Vacaciones;01/09/2025;01/09/2025;Cita médica;SOL-0087;Ventas;31/08/2025;Por horas;3;Aprobada;2025;0,38;0,38;0,0;Disfrutada
+COL-012;Paula Alpízar Salazar;Permiso con goce salarial;02/09/2025;02/09/2025;Reunión en centro educativo;SOL-0088;Servicio al cliente;29/08/2025;Por horas;4;Aprobada;2025;0,5;0,5;0,3;Disfrutada
+COL-016;María José Chavarría Gómez ;Incapacidad;08/09/2025;11/09/2025;Infección respiratoria;SOL-0089;Administrativo;09/09/2025;Días completos;;Aprobada;2025;4,0;4,0;0,0;Disfrutada
+COL-004;Becky Redondo López;Incapacidad;12/09/2025;19/09/2025;Infección respiratoria;SOL-0090;Ventas;13/09/2025;Días completos;;Aprobada;2025;5,0;5,0;0,0;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;12/09/2025;19/09/2025;Descanso personal;SOL-0091;Operaciones;23/07/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-021;Diego Robles Arias;Permiso con goce salarial;16/09/2025;16/09/2025;Trámite legal;SOL-0092;Operaciones;10/09/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-006;Catalina Polini García;Vacaciones;22/09/2025;23/09/2025;Asuntos familiares;SOL-0093;Servicio al cliente;29/07/2025;Días completos;;Rechazada;2025;2,0;0,0;0,0;No aplica
+COL-007;Celeste Madrigal Vargas;Permiso sin goce salarial;22/09/2025;23/09/2025;Trámite migratorio;SOL-0094;Operaciones;20/09/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-013;Mauricio Ramirez Arce;Permiso con goce salarial;24/09/2025;24/09/2025;Cita médica de familiar;SOL-0095;Operaciones;17/09/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-010;Isamar Bonilla Chacón;Permiso con goce salarial;29/09/2025;01/10/2025;Matrimonio;SOL-0096;Contabilidad;19/09/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-016;María José Chavarría Gómez ;Incapacidad;01/10/2025;03/10/2025;Gastroenteritis;SOL-0097;Administrativo;01/10/2025;Días completos;;Aprobada;2025;3,0;3,0;0,0;Disfrutada
+COL-002;Karla Jiménez Rojas;Permiso con goce salarial;07/10/2025;07/10/2025;Reunión en centro educativo;SOL-0098;Contabilidad;02/10/2025;Por horas;2;Aprobada;2025;0,25;0,25;0,0;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Permiso con goce salarial;09/10/2025;09/10/2025;Trámite en institución pública;SOL-0099;Servicio al cliente;03/10/2025;Por horas;3;Aprobada;2025;0,38;0,38;0,0;Disfrutada
+COL-006;Catalina Polini García;Permiso con goce salarial;15/10/2025;15/10/2025;Trámite bancario;SOL-0100;Servicio al cliente;10/10/2025;Por horas;5;Aprobada;2025;0,63;0,63;0,3;Disfrutada
+COL-002;Karla Jiménez Rojas;Vacaciones;16/10/2025;20/10/2025;Descanso personal;SOL-0101;Contabilidad;29/08/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-005;Kristel Sandí Soto;Incapacidad;16/10/2025;20/10/2025;Migraña;SOL-0102;TI;17/10/2025;Días completos;;Aprobada;2025;3,0;3,0;0,0;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;20/10/2025;21/10/2025;Viaje familiar;SOL-0103;Operaciones;22/08/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-012;Paula Alpízar Salazar;Permiso sin goce salarial;22/10/2025;23/10/2025;Asuntos personales;SOL-0104;Servicio al cliente;13/10/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-009;Elvis Kalnins Medina;Permiso con goce salarial;27/10/2025;29/10/2025;Duelo familiar;SOL-0105;Ventas;25/10/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Permiso con goce salarial;27/10/2025;27/10/2025;Trámite legal;SOL-0106;Servicio al cliente;19/10/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-009;Elvis Kalnins Medina;Permiso con goce salarial;30/10/2025;30/10/2025;Cita médica de familiar;SOL-0107;Ventas;22/10/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-016;María José Chavarría Gómez ;Incapacidad;30/10/2025;03/11/2025;Dolor lumbar;SOL-0108;Administrativo;30/10/2025;Días completos;;Aprobada;2025;3,0;3,0;0,0;Disfrutada
+COL-010;Isamar Bonilla Chacón;Permiso sin goce salarial;07/11/2025;07/11/2025;Trámite migratorio;SOL-0109;Contabilidad;28/10/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-020;Steicy Morales Segura;Permiso sin goce salarial;07/11/2025;10/11/2025;Trámite migratorio;SOL-0110;Contabilidad;24/10/2025;Días completos;;Rechazada;2025;2,0;0,0;0,0;No aplica
+COL-005;Kristel Sandí Soto;Incapacidad;10/11/2025;12/11/2025;Lesión deportiva;SOL-0111;TI;12/11/2025;Días completos;;Aprobada;2025;3,0;3,0;0,0;Disfrutada
+COL-002;Karla Jiménez Rojas;Vacaciones;17/11/2025;21/11/2025;Descanso personal;SOL-0112;Contabilidad;03/10/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-007;Celeste Madrigal Vargas;Incapacidad;19/11/2025;24/11/2025;Lesión deportiva;SOL-0113;Operaciones;21/11/2025;Días completos;;Aprobada;2025;4,0;4,0;0,0;Disfrutada
+COL-004;Becky Redondo López;Permiso sin goce salarial;25/11/2025;25/11/2025;Asuntos personales;SOL-0114;Ventas;20/11/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-005;Kristel Sandí Soto;Permiso con goce salarial;27/11/2025;02/12/2025;Duelo familiar;SOL-0115;TI;15/11/2025;Días completos;;Aprobada;2025;3,0;3,0;2,4;Disfrutada
+COL-007;Celeste Madrigal Vargas;Permiso sin goce salarial;28/11/2025;02/12/2025;Asuntos personales;SOL-0116;Operaciones;19/11/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-016;María José Chavarría Gómez ;Permiso con goce salarial;08/12/2025;08/12/2025;Trámite legal;SOL-0117;Administrativo;29/11/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-006;Catalina Polini García;Permiso sin goce salarial;15/12/2025;16/12/2025;Viaje familiar extendido;SOL-0118;Servicio al cliente;09/12/2025;Días completos;;Aprobada;2025;2,0;2,0;1,6;Disfrutada
+COL-013;Mauricio Ramirez Arce;Vacaciones;15/12/2025;19/12/2025;Vacaciones de fin de año;SOL-0119;Operaciones;23/10/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-017;Rodrigo Ruíz Viales;Vacaciones;15/12/2025;18/12/2025;Vacaciones de fin de año;SOL-0120;TI;17/11/2025;Días completos;;Aprobada;2025;4,0;4,0;3,2;Disfrutada
+COL-004;Becky Redondo López;Vacaciones;16/12/2025;19/12/2025;Vacaciones de fin de año;SOL-0121;Ventas;21/10/2025;Días completos;;Aprobada;2025;4,0;4,0;3,2;Disfrutada
+COL-005;Kristel Sandí Soto;Vacaciones;17/12/2025;23/12/2025;Vacaciones de fin de año;SOL-0122;TI;12/11/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-012;Paula Alpízar Salazar;Vacaciones;18/12/2025;23/12/2025;Vacaciones de fin de año;SOL-0123;Servicio al cliente;20/11/2025;Días completos;;Aprobada;2025;4,0;4,0;3,2;Disfrutada
+COL-020;Steicy Morales Segura;Permiso con goce salarial;18/12/2025;18/12/2025;Cita médica especializada;SOL-0124;Contabilidad;09/12/2025;Días completos;;Aprobada;2025;1,0;1,0;0,8;Disfrutada
+COL-009;Elvis Kalnins Medina;Vacaciones;19/12/2025;26/12/2025;Vacaciones de fin de año;SOL-0125;Ventas;17/11/2025;Días completos;;Aprobada;2025;5,0;5,0;4,0;Disfrutada
+COL-021;Diego Robles Arias;Incapacidad;22/12/2025;29/12/2025;Gastroenteritis;SOL-0126;Operaciones;24/12/2025;Días completos;;Aprobada;2025;5,0;5,0;0,0;Disfrutada
+COL-016;María José Chavarría Gómez ;Vacaciones;24/12/2025;30/12/2025;Vacaciones de fin de año;SOL-0127;Administrativo;13/11/2025;Días completos;;Aprobada;2025;4,0;4,0;3,2;Disfrutada
+COL-011;Steve López Segura;Permiso con goce salarial;05/01/2026;05/01/2026;Trámite en institución pública;SOL-0128;TI;04/01/2026;Por horas;2;Rechazada;2026;0,25;0,0;0,0;No aplica
+COL-003;Diana Quesada González;Vacaciones;06/01/2026;08/01/2026;Descanso personal;SOL-0129;Operaciones;16/12/2025;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-009;Elvis Kalnins Medina;Vacaciones;06/01/2026;13/01/2026;Descanso personal;SOL-0130;Ventas;26/11/2025;Días completos;;Aprobada;2026;6,0;6,0;4,8;Disfrutada
+COL-010;Isamar Bonilla Chacón;Vacaciones;06/01/2026;12/01/2026;Descanso personal;SOL-0131;Contabilidad;19/11/2025;Días completos;;Aprobada;2026;5,0;5,0;4,0;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;06/01/2026;09/01/2026;Descanso personal;SOL-0132;Operaciones;12/12/2025;Días completos;;Aprobada;2026;4,0;4,0;3,2;Disfrutada
+COL-022;Lucia Bonilla Trejos;Vacaciones;07/01/2026;09/01/2026;Viaje familiar;SOL-0133;Servicio al cliente;06/12/2025;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-017;Rodrigo Ruíz Viales;Vacaciones;08/01/2026;19/01/2026;Descanso personal;SOL-0134;TI;08/12/2025;Días completos;;Aprobada;2026;8,0;8,0;6,4;Disfrutada
+COL-006;Catalina Polini García;Permiso con goce salarial;12/01/2026;12/01/2026;Cita médica;SOL-0135;Servicio al cliente;06/01/2026;Por horas;5;Aprobada;2026;0,63;0,63;0,3;Disfrutada
+COL-002;Karla Jiménez Rojas;Vacaciones;13/01/2026;14/01/2026;Asuntos familiares;SOL-0136;Contabilidad;06/12/2025;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-002;Karla Jiménez Rojas;Permiso sin goce salarial;26/01/2026;27/01/2026;Asuntos personales;SOL-0137;Contabilidad;23/01/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-002;Karla Jiménez Rojas;Permiso con goce salarial;28/01/2026;28/01/2026;Reunión en centro educativo;SOL-0138;Contabilidad;24/01/2026;Por horas;2;Aprobada;2026;0,25;0,25;0,0;Disfrutada
+COL-013;Mauricio Ramirez Arce;Vacaciones;28/01/2026;28/01/2026;Descanso personal;SOL-0139;Operaciones;13/12/2025;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Permiso con goce salarial;02/02/2026;02/02/2026;Trámite bancario;SOL-0140;Ventas;01/02/2026;Por horas;3;Aprobada;2026;0,38;0,38;0,0;Disfrutada
+COL-013;Mauricio Ramirez Arce;Permiso con goce salarial;03/02/2026;03/02/2026;Cita médica especializada;SOL-0141;Operaciones;29/01/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Permiso con goce salarial;05/02/2026;05/02/2026;Reunión en centro educativo;SOL-0142;Ventas;31/01/2026;Por horas;2;Aprobada;2026;0,25;0,25;0,0;Disfrutada
+COL-011;Steve López Segura;Vacaciones;19/02/2026;19/02/2026;Trámite en institución pública;SOL-0143;TI;12/02/2026;Por horas;5;Aprobada;2026;0,63;0,63;0,3;Disfrutada
+COL-004;Becky Redondo López;Permiso sin goce salarial;23/02/2026;23/02/2026;Asuntos personales;SOL-0144;Ventas;18/02/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso con goce salarial;25/02/2026;25/02/2026;Cita odontológica;SOL-0145;Ventas;21/02/2026;Por horas;4;Aprobada;2026;0,5;0,5;0,3;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso con goce salarial;02/03/2026;02/03/2026;Graduación;SOL-0146;Ventas;27/02/2026;Días completos;;Rechazada;2026;1,0;0,0;0,0;No aplica
+COL-012;Paula Alpízar Salazar;Vacaciones;03/03/2026;03/03/2026;Descanso personal;SOL-0147;Servicio al cliente;28/01/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-013;Mauricio Ramirez Arce;Incapacidad;10/03/2026;10/03/2026;Migraña;SOL-0148;Operaciones;10/03/2026;Días completos;;Aprobada;2026;1,0;1,0;0,0;Disfrutada
+COL-011;Steve López Segura;Vacaciones;11/03/2026;12/03/2026;Descanso personal;SOL-0149;TI;24/01/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-012;Paula Alpízar Salazar;Permiso sin goce salarial;13/03/2026;16/03/2026;Asuntos personales;SOL-0150;Servicio al cliente;04/03/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Incapacidad;16/03/2026;24/03/2026;Infección respiratoria;SOL-0151;Operaciones;18/03/2026;Días completos;;Aprobada;2026;7,0;7,0;0,0;Disfrutada
+COL-022;Lucia Bonilla Trejos;Incapacidad;16/03/2026;17/03/2026;Gastroenteritis;SOL-0152;Servicio al cliente;18/03/2026;Días completos;;Aprobada;2026;2,0;2,0;0,0;Disfrutada
+COL-004;Becky Redondo López;Permiso con goce salarial;18/03/2026;20/03/2026;Duelo familiar;SOL-0153;Ventas;13/03/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso sin goce salarial;23/03/2026;23/03/2026;Viaje familiar extendido;SOL-0154;Ventas;20/03/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Permiso con goce salarial;26/03/2026;26/03/2026;Cita médica de familiar;SOL-0155;Ventas;14/03/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-010;Isamar Bonilla Chacón;Vacaciones;30/03/2026;06/04/2026;Semana Santa;SOL-0156;Contabilidad;12/03/2026;Días completos;;Aprobada;2026;4,0;4,0;3,2;Disfrutada
+COL-016;María José Chavarría Gómez ;Vacaciones;30/03/2026;07/04/2026;Semana Santa;SOL-0157;Administrativo;07/03/2026;Días completos;;Aprobada;2026;5,0;5,0;4,0;Disfrutada
+COL-013;Mauricio Ramirez Arce;Incapacidad;31/03/2026;10/04/2026;Dolor lumbar;SOL-0158;Operaciones;31/03/2026;Días completos;;Aprobada;2026;7,0;7,0;0,0;Disfrutada
+COL-005;Kristel Sandí Soto;Vacaciones;01/04/2026;07/04/2026;Semana Santa;SOL-0159;TI;16/03/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-009;Elvis Kalnins Medina;Vacaciones;01/04/2026;07/04/2026;Semana Santa;SOL-0160;Ventas;31/01/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-020;Steicy Morales Segura;Vacaciones;01/04/2026;08/04/2026;Semana Santa;SOL-0161;Contabilidad;22/02/2026;Días completos;;Aprobada;2026;4,0;4,0;3,2;Disfrutada
+COL-007;Celeste Madrigal Vargas;Permiso con goce salarial;06/04/2026;08/04/2026;Matrimonio;SOL-0162;Operaciones;31/03/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-014;Tamara Macias Villalobos;Vacaciones;06/04/2026;09/04/2026;Semana Santa;SOL-0163;Ventas;05/03/2026;Días completos;;Aprobada;2026;4,0;4,0;3,2;Disfrutada
+COL-009;Elvis Kalnins Medina;Incapacidad;10/04/2026;16/04/2026;Gastroenteritis;SOL-0164;Ventas;12/04/2026;Días completos;;Aprobada;2026;5,0;5,0;0,0;Disfrutada
+COL-011;Steve López Segura;Permiso con goce salarial;15/04/2026;15/04/2026;Trámite bancario;SOL-0165;TI;13/04/2026;Por horas;3;Aprobada;2026;0,38;0,38;0,0;Disfrutada
+COL-002;Karla Jiménez Rojas;Permiso sin goce salarial;16/04/2026;16/04/2026;Viaje familiar extendido;SOL-0166;Contabilidad;11/04/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Permiso sin goce salarial;17/04/2026;17/04/2026;Asuntos personales;SOL-0167;Servicio al cliente;03/04/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;21/04/2026;21/04/2026;Reunión en centro educativo;SOL-0168;Operaciones;18/04/2026;Por horas;4;Aprobada;2026;0,5;0,5;0,3;Disfrutada
+COL-011;Steve López Segura;Incapacidad;23/04/2026;27/04/2026;Gastroenteritis;SOL-0169;TI;23/04/2026;Días completos;;Aprobada;2026;3,0;3,0;0,0;Disfrutada
+COL-021;Diego Robles Arias;Permiso sin goce salarial;27/04/2026;27/04/2026;Viaje familiar extendido;SOL-0170;Operaciones;24/04/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-021;Diego Robles Arias;Incapacidad;29/04/2026;08/05/2026;Migraña;SOL-0171;Operaciones;01/05/2026;Días completos;;Aprobada;2026;7,0;7,0;0,0;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso con goce salarial;08/05/2026;08/05/2026;Trámite bancario;SOL-0172;Ventas;07/05/2026;Por horas;2;Aprobada;2026;0,25;0,25;0,0;Disfrutada
+COL-010;Isamar Bonilla Chacón;Permiso con goce salarial;18/05/2026;18/05/2026;Cita médica de familiar;SOL-0173;Contabilidad;10/05/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-020;Steicy Morales Segura;Permiso sin goce salarial;21/05/2026;21/05/2026;Asuntos personales;SOL-0174;Contabilidad;12/05/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-004;Becky Redondo López;Permiso sin goce salarial;22/05/2026;25/05/2026;Trámite migratorio;SOL-0175;Ventas;13/05/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-004;Becky Redondo López;Permiso sin goce salarial;27/05/2026;28/05/2026;Trámite migratorio;SOL-0176;Ventas;13/05/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-003;Diana Quesada González;Incapacidad;28/05/2026;01/06/2026;Lesión deportiva;SOL-0177;Operaciones;28/05/2026;Días completos;;Aprobada;2026;3,0;3,0;0,0;Disfrutada
+COL-009;Elvis Kalnins Medina;Permiso con goce salarial;29/05/2026;02/06/2026;Matrimonio;SOL-0178;Ventas;16/05/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-012;Paula Alpízar Salazar;Permiso con goce salarial;08/06/2026;08/06/2026;Graduación;SOL-0179;Servicio al cliente;04/06/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-011;Steve López Segura;Incapacidad;10/06/2026;23/06/2026;Infección respiratoria;SOL-0180;TI;12/06/2026;Días completos;;Aprobada;2026;10,0;10,0;0,0;Disfrutada
+COL-022;Lucia Bonilla Trejos;Permiso con goce salarial;10/06/2026;10/06/2026;Cita médica especializada;SOL-0181;Servicio al cliente;31/05/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-023;Zaid Garcia Calderón;Permiso con goce salarial;12/06/2026;16/06/2026;Matrimonio;SOL-0182;Operaciones;05/06/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Vacaciones;15/06/2026;15/06/2026;Cita odontológica;SOL-0183;Ventas;12/06/2026;Por horas;1;Aprobada;2026;0,13;0,13;0,0;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Vacaciones;22/06/2026;23/06/2026;Asuntos familiares;SOL-0184;Ventas;19/05/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-011;Steve López Segura;Permiso con goce salarial;24/06/2026;24/06/2026;Reunión en centro educativo;SOL-0185;TI;23/06/2026;Por horas;3;Aprobada;2026;0,38;0,38;0,0;Disfrutada
+COL-022;Lucia Bonilla Trejos;Incapacidad;29/06/2026;29/06/2026;Procedimiento menor;SOL-0186;Servicio al cliente;30/06/2026;Días completos;;Aprobada;2026;1,0;1,0;0,0;Disfrutada
+COL-011;Steve López Segura;Permiso con goce salarial;02/07/2026;06/07/2026;Duelo familiar;SOL-0187;TI;29/06/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-013;Mauricio Ramirez Arce;Vacaciones;06/07/2026;10/07/2026;Vacaciones de medio año;SOL-0188;Operaciones;17/06/2026;Días completos;;Aprobada;2026;5,0;5,0;4,0;Disfrutada
+COL-014;Tamara Macias Villalobos;Vacaciones;06/07/2026;10/07/2026;Vacaciones de medio año;SOL-0189;Ventas;28/05/2026;Días completos;;Rechazada;2026;5,0;0,0;0,0;No aplica
+COL-021;Diego Robles Arias;Vacaciones;06/07/2026;10/07/2026;Asuntos familiares;SOL-0190;Operaciones;27/05/2026;Días completos;;Aprobada;2026;5,0;5,0;4,0;Disfrutada
+COL-007;Celeste Madrigal Vargas;Vacaciones;07/07/2026;13/07/2026;Vacaciones de medio año;SOL-0191;Operaciones;10/05/2026;Días completos;;Aprobada;2026;5,0;5,0;4,0;Disfrutada
+COL-011;Steve López Segura;Vacaciones;08/07/2026;10/07/2026;Vacaciones de medio año;SOL-0192;TI;18/06/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-004;Becky Redondo López;Vacaciones;09/07/2026;13/07/2026;Vacaciones de medio año;SOL-0193;Ventas;05/06/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;14/07/2026;21/07/2026;Vacaciones de medio año;SOL-0194;Operaciones;19/06/2026;Días completos;;Aprobada;2026;6,0;6,0;4,8;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Vacaciones;16/07/2026;22/07/2026;Vacaciones de medio año;SOL-0195;Ventas;20/05/2026;Días completos;;Aprobada;2026;5,0;5,0;4,0;Disfrutada
+COL-006;Catalina Polini García;Vacaciones;17/07/2026;23/07/2026;Vacaciones de medio año;SOL-0196;Servicio al cliente;07/06/2026;Días completos;;Aprobada;2026;5,0;5,0;4,0;Disfrutada
+COL-012;Paula Alpízar Salazar;Vacaciones;17/07/2026;22/07/2026;Vacaciones de medio año;SOL-0197;Servicio al cliente;03/06/2026;Días completos;;Aprobada;2026;4,0;4,0;3,2;Disfrutada
+COL-002;Karla Jiménez Rojas;Incapacidad;20/07/2026;22/07/2026;Gastroenteritis;SOL-0198;Contabilidad;22/07/2026;Días completos;;Aprobada;2026;3,0;3,0;0,0;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso con goce salarial;20/07/2026;21/07/2026;Nacimiento de hijo(a);SOL-0199;Ventas;08/07/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-012;Paula Alpízar Salazar;Incapacidad;27/07/2026;29/07/2026;Procedimiento menor;SOL-0200;Servicio al cliente;29/07/2026;Días completos;;Aprobada;2026;3,0;3,0;0,0;Disfrutada
+COL-016;María José Chavarría Gómez ;Incapacidad;27/07/2026;28/07/2026;Dolor lumbar;SOL-0201;Administrativo;27/07/2026;Días completos;;Aprobada;2026;2,0;2,0;0,0;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Incapacidad;04/08/2026;10/08/2026;Gripe / influenza;SOL-0202;Ventas;04/08/2026;Días completos;;Aprobada;2026;5,0;5,0;0,0;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Incapacidad;07/08/2026;17/08/2026;Lesión deportiva;SOL-0203;Operaciones;07/08/2026;Días completos;;Aprobada;2026;7,0;7,0;0,0;Disfrutada
+COL-006;Catalina Polini García;Vacaciones;10/08/2026;19/08/2026;Descanso personal;SOL-0204;Servicio al cliente;15/06/2026;Días completos;;Aprobada;2026;8,0;8,0;6,4;Disfrutada
+COL-011;Steve López Segura;Vacaciones;10/08/2026;12/08/2026;Descanso personal;SOL-0205;TI;07/07/2026;Días completos;;Rechazada;2026;3,0;0,0;0,0;No aplica
+COL-017;Rodrigo Ruíz Viales;Permiso sin goce salarial;10/08/2026;11/08/2026;Asuntos personales;SOL-0206;TI;03/08/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-014;Tamara Macias Villalobos;Vacaciones;11/08/2026;18/08/2026;Descanso personal;SOL-0207;Ventas;02/07/2026;Días completos;;Rechazada;2026;6,0;0,0;0,0;No aplica
+COL-016;María José Chavarría Gómez ;Vacaciones;11/08/2026;17/08/2026;Descanso personal;SOL-0208;Administrativo;03/07/2026;Días completos;;Aprobada;2026;5,0;5,0;4,0;Disfrutada
+COL-007;Celeste Madrigal Vargas;Vacaciones;12/08/2026;17/08/2026;Descanso personal;SOL-0209;Operaciones;03/07/2026;Días completos;;Aprobada;2026;4,0;4,0;3,2;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Vacaciones;12/08/2026;25/08/2026;Descanso personal;SOL-0210;Servicio al cliente;15/06/2026;Días completos;;Aprobada;2026;10,0;10,0;8,0;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Vacaciones;12/08/2026;13/08/2026;Viaje familiar;SOL-0211;Ventas;17/07/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-005;Kristel Sandí Soto;Vacaciones;13/08/2026;24/08/2026;Descanso personal;SOL-0212;TI;08/07/2026;Días completos;;Aprobada;2026;8,0;8,0;6,4;Disfrutada
+COL-022;Lucia Bonilla Trejos;Vacaciones;13/08/2026;20/08/2026;Descanso personal;SOL-0213;Servicio al cliente;13/07/2026;Días completos;;Aprobada;2026;6,0;6,0;4,8;Disfrutada
+COL-002;Karla Jiménez Rojas;Vacaciones;14/08/2026;18/08/2026;Descanso personal;SOL-0214;Contabilidad;15/06/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-003;Diana Quesada González;Incapacidad;14/08/2026;24/08/2026;Migraña;SOL-0215;Operaciones;16/08/2026;Días completos;;Aprobada;2026;7,0;7,0;0,0;Disfrutada
+COL-023;Zaid Garcia Calderón;Incapacidad;17/08/2026;28/08/2026;Gastroenteritis;SOL-0216;Operaciones;19/08/2026;Días completos;;Aprobada;2026;10,0;10,0;0,0;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;18/08/2026;18/08/2026;Viaje familiar;SOL-0217;Operaciones;16/07/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso con goce salarial;21/08/2026;21/08/2026;Reunión en centro educativo;SOL-0218;Ventas;17/08/2026;Por horas;2;Aprobada;2026;0,25;0,25;0,0;Disfrutada
+COL-009;Elvis Kalnins Medina;Incapacidad;24/08/2026;07/09/2026;Migraña;SOL-0219;Ventas;24/08/2026;Días completos;;Aprobada;2026;10,0;10,0;0,0;Disfrutada
+COL-013;Mauricio Ramirez Arce;Incapacidad;24/08/2026;28/08/2026;Gripe / influenza;SOL-0220;Operaciones;24/08/2026;Días completos;;Aprobada;2026;5,0;5,0;0,0;Disfrutada
+COL-022;Lucia Bonilla Trejos;Permiso con goce salarial;24/08/2026;24/08/2026;Trámite legal;SOL-0221;Servicio al cliente;14/08/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-004;Becky Redondo López;Permiso con goce salarial;26/08/2026;28/08/2026;Duelo familiar;SOL-0222;Ventas;16/08/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-010;Isamar Bonilla Chacón;Incapacidad;26/08/2026;28/08/2026;Gastroenteritis;SOL-0223;Contabilidad;28/08/2026;Días completos;;Aprobada;2026;3,0;3,0;0,0;Disfrutada
+COL-014;Tamara Macias Villalobos;Vacaciones;28/08/2026;28/08/2026;Descanso personal;SOL-0224;Ventas;05/07/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-011;Steve López Segura;Permiso con goce salarial;01/09/2026;01/09/2026;Trámite en institución pública;SOL-0225;TI;27/08/2026;Por horas;2;Aprobada;2026;0,25;0,25;0,0;Disfrutada
+COL-013;Mauricio Ramirez Arce;Permiso con goce salarial;01/09/2026;01/09/2026;Trámite bancario;SOL-0226;Operaciones;25/08/2026;Por horas;3;Aprobada;2026;0,38;0,38;0,0;Disfrutada
+COL-004;Becky Redondo López;Incapacidad;03/09/2026;11/09/2026;Gastroenteritis;SOL-0227;Ventas;03/09/2026;Días completos;;Aprobada;2026;7,0;7,0;0,0;Disfrutada
+COL-005;Kristel Sandí Soto;Permiso con goce salarial;03/09/2026;03/09/2026;Cita médica;SOL-0228;TI;02/09/2026;Por horas;2;Aprobada;2026;0,25;0,25;0,0;Disfrutada
+COL-017;Rodrigo Ruíz Viales;Incapacidad;07/09/2026;09/09/2026;Procedimiento menor;SOL-0229;TI;09/09/2026;Días completos;;Aprobada;2026;3,0;3,0;0,0;Disfrutada
+COL-013;Mauricio Ramirez Arce;Permiso sin goce salarial;09/09/2026;09/09/2026;Trámite migratorio;SOL-0230;Operaciones;03/09/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-023;Zaid Garcia Calderón;Permiso con goce salarial;09/09/2026;09/09/2026;Cita odontológica;SOL-0231;Operaciones;07/09/2026;Por horas;3;Rechazada;2026;0,38;0,0;0,0;No aplica
+COL-014;Tamara Macias Villalobos;Permiso con goce salarial;10/09/2026;10/09/2026;Cita médica especializada;SOL-0232;Ventas;08/09/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Incapacidad;17/09/2026;22/09/2026;Gripe / influenza;SOL-0233;Operaciones;17/09/2026;Días completos;;Aprobada;2026;4,0;4,0;0,0;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso con goce salarial;18/09/2026;18/09/2026;Cita odontológica;SOL-0234;Ventas;16/09/2026;Por horas;4;Aprobada;2026;0,5;0,5;0,3;Disfrutada
+COL-019;Juan Carlos Fallas Araya;Incapacidad;21/09/2026;23/09/2026;Gripe / influenza;SOL-0235;Ventas;23/09/2026;Días completos;;Aprobada;2026;3,0;3,0;0,0;Disfrutada
+COL-012;Paula Alpízar Salazar;Incapacidad;22/09/2026;30/09/2026;Infección respiratoria;SOL-0236;Servicio al cliente;22/09/2026;Días completos;;Aprobada;2026;7,0;7,0;0,0;Disfrutada
+COL-014;Tamara Macias Villalobos;Vacaciones;30/09/2026;01/10/2026;Descanso personal;SOL-0237;Ventas;21/08/2026;Días completos;;Aprobada;2026;2,0;2,0;1,6;Disfrutada
+COL-022;Lucia Bonilla Trejos;Permiso con goce salarial;05/10/2026;05/10/2026;Reunión en centro educativo;SOL-0238;Servicio al cliente;03/10/2026;Por horas;3;Aprobada;2026;0,38;0,38;0,0;Disfrutada
+COL-001;Guido Alvarado Castro;Incapacidad;12/10/2026;23/10/2026;Gastroenteritis;SOL-0239;Administrativo;13/10/2026;Días completos;;Aprobada;2026;10,0;10,0;0,0;Disfrutada
+COL-020;Steicy Morales Segura;Vacaciones;12/10/2026;16/10/2026;Descanso personal;SOL-0240;Contabilidad;22/08/2026;Días completos;;Aprobada;2026;5,0;5,0;4,0;Disfrutada
+COL-010;Isamar Bonilla Chacón;Permiso con goce salarial;14/10/2026;14/10/2026;Cita médica;SOL-0241;Contabilidad;08/10/2026;Por horas;1;Rechazada;2026;0,13;0,0;0,0;No aplica
+COL-002;Karla Jiménez Rojas;Permiso con goce salarial;19/10/2026;21/10/2026;Matrimonio;SOL-0242;Contabilidad;11/10/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Disfrutada
+COL-020;Steicy Morales Segura;Incapacidad;26/10/2026;03/11/2026;Migraña;SOL-0243;Contabilidad;27/10/2026;Días completos;;Aprobada;2026;7,0;7,0;0,0;Disfrutada
+COL-004;Becky Redondo López;Permiso con goce salarial;29/10/2026;29/10/2026;Trámite bancario;SOL-0244;Ventas;22/10/2026;Por horas;2;Aprobada;2026;0,25;0,25;0,0;Disfrutada
+COL-002;Karla Jiménez Rojas;Permiso con goce salarial;09/11/2026;09/11/2026;Reunión en centro educativo;SOL-0245;Contabilidad;02/11/2026;Por horas;1;Aprobada;2026;0,13;0,13;0,0;Disfrutada
+COL-010;Isamar Bonilla Chacón;Incapacidad;09/11/2026;11/11/2026;Migraña;SOL-0246;Contabilidad;09/11/2026;Días completos;;Aprobada;2026;3,0;3,0;0,0;Disfrutada
+COL-018;Amanda Gutierrez Cascante;Incapacidad;09/11/2026;09/11/2026;Infección respiratoria;SOL-0247;Servicio al cliente;11/11/2026;Días completos;;Aprobada;2026;1,0;1,0;0,0;Disfrutada
+COL-021;Diego Robles Arias;Incapacidad;09/11/2026;09/11/2026;Infección respiratoria;SOL-0248;Operaciones;09/11/2026;Días completos;;Aprobada;2026;1,0;1,0;0,0;Disfrutada
+COL-012;Paula Alpízar Salazar;Incapacidad;10/11/2026;10/11/2026;Gripe / influenza;SOL-0249;Servicio al cliente;10/11/2026;Días completos;;Aprobada;2026;1,0;1,0;0,0;Disfrutada
+COL-014;Tamara Macias Villalobos;Vacaciones;18/11/2026;18/11/2026;Trámite en institución pública;SOL-0250;Ventas;14/11/2026;Por horas;2;Aprobada;2026;0,25;0,25;0,0;Disfrutada
+COL-002;Karla Jiménez Rojas;Incapacidad;23/11/2026;27/11/2026;Migraña;SOL-0251;Contabilidad;23/11/2026;Días completos;;Aprobada;2026;5,0;5,0;0,0;Disfrutada
+COL-012;Paula Alpízar Salazar;Permiso con goce salarial;23/11/2026;23/11/2026;Trámite legal;SOL-0252;Servicio al cliente;10/11/2026;Días completos;;Aprobada;2026;1,0;1,0;0,8;Disfrutada
+COL-014;Tamara Macias Villalobos;Permiso con goce salarial;30/11/2026;30/11/2026;Cita odontológica;SOL-0253;Ventas;25/11/2026;Por horas;1;Aprobada;2026;0,13;0,13;0,0;Disfrutada
+COL-020;Steicy Morales Segura;Permiso con goce salarial;30/11/2026;30/11/2026;Cita médica;SOL-0254;Contabilidad;26/11/2026;Por horas;2;Aprobada;2026;0,25;0,25;0,0;Disfrutada
+COL-015;Marcos Ramirez Fonseca;Permiso con goce salarial;03/12/2026;03/12/2026;Reunión en centro educativo;SOL-0255;Operaciones;26/11/2026;Por horas;1;Aprobada;2026;0,13;0,13;0,0;Programada
+COL-012;Paula Alpízar Salazar;Vacaciones;17/12/2026;22/12/2026;Vacaciones de fin de año;SOL-0256;Servicio al cliente;18/11/2026;Días completos;;Aprobada;2026;4,0;4,0;3,2;Programada
+COL-011;Steve López Segura;Vacaciones;18/12/2026;24/12/2026;Vacaciones de fin de año;SOL-0257;TI;20/11/2026;Días completos;;Aprobada;2026;5,0;5,0;4,0;Programada
+COL-007;Celeste Madrigal Vargas;Vacaciones;21/12/2026;23/12/2026;Vacaciones de fin de año;SOL-0258;Operaciones;11/11/2026;Días completos;;Aprobada;2026;3,0;3,0;2,4;Programada
+COL-015;Marcos Ramirez Fonseca;Vacaciones;21/12/2026;24/12/2026;Vacaciones de fin de año;SOL-0259;Operaciones;26/11/2026;Días completos;;Aprobada;2026;4,0;4,0;3,2;Programada

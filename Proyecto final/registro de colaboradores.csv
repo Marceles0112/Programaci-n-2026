@@ -1,0 +1,24 @@
+﻿ID;Departamento;Nombre;Fecha de ingreso;Saldo del 2025;Días disponibles 2026;Días utilizados 2026;Puesto;Estado;Antigüedad (años);Meses completos 2026;Días acumulados 2026;Días por antigüedad 2026;Días de ausencia 2026;Días de incapacidad 2026
+COL-001;Administrativo;Guido Alvarado Castro;01/02/2018;11,6;22,4;0,0;Gerente General;Activo;8;11;8,8;2,0;10,0;10,0
+COL-002;Contabilidad;Karla Jiménez Rojas;12/03/2018;9,4;11,4;8,8;Contadora;Activo;8;11;8,8;2,0;19,4;8,0
+COL-003;Operaciones;Diana Quesada González;04/06/2018;11,6;20,0;2,4;Coordinadora de Operaciones;Activo;8;11;8,8;2,0;13,0;10,0
+COL-004;Ventas;Becky Redondo López;14/01/2019;9,8;9,4;11,2;Ejecutiva de Ventas;Activo;7;11;8,8;2,0;21,3;7,0
+COL-005;TI;Kristel Sandí Soto;20/05/2019;9,0;11,0;8,8;Desarrollador;Activo;7;11;8,8;2,0;11,3;0,0
+COL-006;Servicio al cliente;Catalina Polini García;02/09/2019;11,6;11,7;10,7;Agente de Servicio al Cliente;Activo;7;11;8,8;2,0;13,6;0,0
+COL-007;Operaciones;Celeste Madrigal Vargas;17/02/2020;11,6;10,4;12,0;Asistente de Operaciones;Activo;6;11;8,8;2,0;15,0;0,0
+COL-008;Administrativo;Yamileth Vargas Arroyo;27/07/2020;11,6;22,4;0,0;Asistente Administrativa;Activo;6;11;8,8;2,0;0,0;0,0
+COL-009;Ventas;Elvis Kalnins Medina;09/11/2020;10,3;11,5;9,6;Ejecutivo de Ventas;Activo;6;11;8,8;2,0;27,0;15,0
+COL-010;Contabilidad;Isamar Bonilla Chacón;01/03/2021;9,6;12,4;8,0;Analista Contable;Activo;5;11;8,8;2,0;16,0;6,0
+COL-011;TI;Steve López Segura;14/06/2021;4,6;4,7;10,7;Soporte Técnico;Activo;5;11;8,8;2,0;27,6;13,0
+COL-012;Servicio al cliente;Paula Alpízar Salazar;18/10/2021;4,5;4,9;10,4;Supervisora de Servicio al Cliente;Activo;5;11;8,8;2,0;24,0;11,0
+COL-013;Operaciones;Mauricio Ramirez Arce;24/01/2022;9,6;12,0;6,4;Operario;Activo;4;11;8,8;0,0;21,4;13,0
+COL-014;Ventas;Tamara Macias Villalobos;09/05/2022;4,0;3,4;9,4;Ejecutiva de Ventas;Activo;4;11;8,8;0,0;12,9;0,0
+COL-015;Operaciones;Marcos Ramirez Fonseca;12/09/2022;5,6;2,1;12,3;Operario;Activo;4;11;8,8;0,0;33,6;18,0
+COL-016;Administrativo;María José Chavarría Gómez ;13/02/2023;9,6;10,4;8,0;Recepcionista;Activo;3;11;8,8;0,0;12,0;2,0
+COL-017;TI;Rodrigo Ruíz Viales;24/07/2023;8,1;8,9;8,0;Administrador de Sistemas;Activo;3;11;8,8;0,0;13,0;3,0
+COL-018;Servicio al cliente;Amanda Gutierrez Cascante;02/10/2023;5,9;5,9;8,8;Agente de Servicio al Cliente;Activo;3;11;8,8;0,0;12,0;1,0
+COL-019;Ventas;Juan Carlos Fallas Araya;18/03/2024;7,2;8,0;8,0;Ejecutivo de Ventas;Activo;2;11;8,8;0,0;18,8;8,0
+COL-020;Contabilidad;Steicy Morales Segura;05/08/2024;8,8;9,6;8,0;Asistente Contable;Activo;2;11;8,8;0,0;17,3;7,0
+COL-021;Operaciones;Diego Robles Arias;10/02/2025;8,0;12,0;4,8;Operario;Activo;1;11;8,8;0,0;14,0;8,0
+COL-022;Servicio al cliente;Lucia Bonilla Trejos;21/07/2025;0,0;0,0;8,8;Agente de Servicio al Cliente;Activo;1;11;8,8;0,0;14,4;3,0
+COL-023;Operaciones;Zaid Garcia Calderón;23/02/2026;0,0;4,8;2,4;Operario;Activo;0;9;7,2;0,0;13,0;10,0
