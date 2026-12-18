@@ -39,6 +39,10 @@ import matplotlib.pyplot as plt
 from datos import preparar_datos, filtrar_periodo
 
 # Escriba TODO su código debajo de esta línea
+# Este es un gráfico de líneas, que muestra la evolución de los nacimientos y
+# defunciones en Costa Rica a lo largo de los años, permite observar la tendencia
+# general a largo plazo, y permite entender el comportamiento de los nacimientos y defunciones.
+
 def graficar_tendencias(datos, archivo):
     serie_x = "Año"
     filtro = ["Nacimientos", "Defunciones"]
@@ -49,6 +53,11 @@ def graficar_tendencias(datos, archivo):
     plt.savefig(archivo)
     plt.show()
     plt.close()
+
+# Este es un gráfico de líneas, que muestra una comparación entre dos variables, 
+# pero centradas en el año de inicio y el año de fin, mediante la función filtrar_periodo
+# tiene como función analizar a mayor detalle lo ocurrido en una época en específico
+# esto permite comprender a detalle los datos.
 
 def graficar_periodo(datos, inicio, fin, archivo):
   datos_periodo = filtrar_periodo(datos, inicio, fin)
@@ -62,6 +71,9 @@ def graficar_periodo(datos, inicio, fin, archivo):
   plt.show()
   plt.close()
 
+# Este es un gráfico de barras, que presenta el saldo (diferencia entre nacimientos y defunciones),
+# tiene como objetivo permitir comparar en que años hubo un mayor crecimiento de la población 
+# y en cuales el crecimiento se redujo.
 def graficar_saldo(datos, inicio, fin, archivo):
     datos_filtrados = filtrar_periodo(datos, inicio, fin)
     grafico = datos_filtrados.plot(kind="bar", x="Año", y="Saldo",
