@@ -59,6 +59,10 @@ def preparar_datos():
      datos = cargar_datos(RUTA)
      datos = agregar_saldo(datos)
      return datos
+
+def filtrar_periodo(datos, inicio, fin):
+     condicion = (datos["Año"] >= inicio) & (datos["Año"] <= fin)
+     return datos[condicion]
      
 if __name__ == "__main__":
      print("Este es datos.py: la única puerta de entrada a los datos")

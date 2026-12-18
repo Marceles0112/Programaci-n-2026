@@ -36,18 +36,48 @@ Compruebe: python verificar.py graficos
 """
 import matplotlib.pyplot as plt
 
+from datos import preparar_datos, filtrar_periodo
+
 # Escriba TODO su código debajo de esta línea
-def graficar_tendencias(df):
+def graficar_tendencias(datos, archivo):
+    serie_x = "Año"
+    filtro = ["Nacimientos", "Defunciones"]
+    grafico = datos.plot(x = serie_x, y = filtro,
+                        title = "Nacimientos y defunciones en Costa Rica",
+                        xlabel="Año", ylabel="Cantidad",
+                        figsize=(10, 6))
+    plt.savefig(archivo)
+    plt.show()
+    plt.close()
+
+def graficar_periodo(datos, inicio, fin, archivo):
+  datos_periodo = filtrar_periodo(datos, inicio, fin)
   serie_x = "Año"
-  filtro = ["Nacimientos", "Defunciones"]  
-  grafico = df.plot(x = serie_x, y = filtro,
-                title = "Nacimientos y defunciones en Costa Rica",
+  filtro = ["Nacimientos", "Defunciones"]
+  grafico = datos_periodo.plot(x = serie_x, y = filtro,
+                title = f"Nacimientos y defunciones por periodo ({inicio} - {fin})",
                 xlabel="Año", ylabel="Cantidad",
                 figsize=(10, 6))
-  return grafico
+  plt.savefig(archivo)
+  plt.show()
+  plt.close()
+
+def graficar_saldo(datos, inicio, fin, archivo):
+    datos_filtrados = filtrar_periodo(datos, inicio, fin)
+    grafico = datos_filtrados.plot(kind="bar", x="Año", y="Saldo",
+                                  title=f"Saldo demográfico ({inicio} - {fin})",
+                                  ylabel="Saldo",
+                                  legend=False,
+                                  figsize=(10, 6))
+    plt.savefig(archivo)
+    plt.show()
+    plt.close()
 
 
 if __name__ == "__main__":
-    from datos import preparar_datos
     df = preparar_datos()
-    print("\nResumen:", graficar_tendencias(df))
+    if df is not None:
+        graficar_tendencias(df, "tendencias.png")
+        graficar_periodo(df, 2000, 2020, "periodo.png")
+        graficar_saldo(df, 2000, 2020, "saldo.png")
+        print("Gráficos guardados correctamente.")
