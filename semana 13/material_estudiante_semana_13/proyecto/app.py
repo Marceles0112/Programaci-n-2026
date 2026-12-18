@@ -36,11 +36,13 @@ Compruebe: python verificar.py app
 # Escriba TODO su código debajo de esta línea
 import matplotlib.pyplot as plt
 
+from pathlib import Path
+
 from datos import preparar_datos
 
 from analisis import (resumen, filtrar_periodo, saldo_menor_limite, anios_record, mi_pregunta)
 
-from graficos import graficar_tendencias
+from graficos import graficar_tendencias, graficar_periodo, graficar_saldo
 
 def main():
    df = preparar_datos()
@@ -57,6 +59,7 @@ def main():
          print("5 - Mi pregunta")
          print("6 - Gráfico de tendencia")
          print("7 - Gráfico de un periodo")
+         print("8 - Gráfico de saldo")
          print("0 - Salir")
          opcion = input("Ingrese una opción: ")
          
@@ -99,7 +102,23 @@ def main():
             graficar_tendencias(df)   
             plt.show()
          elif opcion == "7":
-            pass
+            try:
+               inicio = int(input("Ingrese el año inicial: "))
+               fin = int(input("Ingrese el año final: "))
+               ruta_archivo = RUTA = Path(__file__).parent / "grafico_periodo.png"
+               graficar_periodo(df, inicio, fin, ruta_archivo)
+               plt.show()
+            except ValueError:
+               print("Error: Debe ingresar años válidos en números enteros.")
+         elif opcion == "8":
+            try:
+               inicio = int(input("Ingrese el año inicial: "))
+               fin = int(input("Ingrese el año final: "))
+               ruta_archivo = RUTA = Path(__file__).parent / "grafico_saldo.png"
+               graficar_saldo(df, inicio, fin, ruta_archivo)
+               plt.show()
+            except ValueError:
+               print("Error: Debe ingresar años válidos en números enteros.")
          elif opcion == "0":
             input("Saliendo del programa... Presione Enter para continuar")
             break
