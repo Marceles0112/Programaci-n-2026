@@ -74,6 +74,7 @@ def graficar_periodo(datos, inicio, fin, archivo):
 # Este es un gráfico de barras, que presenta el saldo (diferencia entre nacimientos y defunciones),
 # tiene como objetivo permitir comparar en que años hubo un mayor crecimiento de la población 
 # y en cuales el crecimiento se redujo.
+
 def graficar_saldo(datos, inicio, fin, archivo):
     datos_filtrados = filtrar_periodo(datos, inicio, fin)
     grafico = datos_filtrados.plot(kind="bar", x="Año", y="Saldo",
