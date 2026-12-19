@@ -41,3 +41,65 @@ Revisamos:  python comprobar.py
 """
 
 # Escribimos TODO nuestro código debajo de esta línea
+#Se importa todo
+
+from fundamentos import a_gwh, pedir_anio
+from datos import preparar_datos
+from analisis import resumen, planta_record
+from graficos import graficar_por_anio
+
+#Requisito 7: main()
+
+def mostrar_menu():
+   print("\n=== MENÚ DE INFORMACIÓN ===")
+   print("1. Resumen general")
+   print("2. Planta récord de un año")
+   print("3. Gráfico de energía por año")
+   print("0. Salir")
+
+
+def main():
+   tabla = preparar_datos()
+   if tabla is None:
+      print("No se pudo cargar la tabla. El programa se termina.")
+      return
+   
+   while True:
+      mostrar_menu()
+      opcion = input("Elija una opción: ").strip()
+
+      if opcion == "1":
+         datos = resumen(tabla)
+         print("Registros:", datos["registros"])
+         print("Plantas:", datos["plantas"])
+         print("Total (GWh):", datos["total_gwh"])
+         print("Porcentaje hídrica:", datos["porcentaje_hidrica"])
+
+      elif opcion == "2":
+         primero = int(tabla["Año"].min())
+         ultimo = int(tabla["Año"].max())
+         anio = pedir_anio(primero, ultimo)
+         resultado = planta_record(tabla, anio)
+         if resultado is None:
+            print("No hay datos para ese año.")
+         else:
+            nombre, energia = resultado
+            print(f"Planta récord de {anio}: {nombre}, {a_gwh(energia)} GWh")
+
+      elif opcion == "3":
+         fuente = input("Fuente (Enter para todas): ").strip()
+         if fuente == "":
+               fuente = None
+         graficar_por_anio(tabla, "grafico_anios.png", fuente)
+         print("Gráfico guardado en grafico_anios.png")
+
+      elif opcion == "0":
+         print("Nos vemos pronto!")
+         break
+
+      else:
+         print("Opción no válida. Intente de nuevo.")
+
+
+if __name__ == "__main__":
+   main()

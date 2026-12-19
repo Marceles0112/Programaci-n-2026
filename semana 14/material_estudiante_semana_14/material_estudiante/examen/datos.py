@@ -37,3 +37,46 @@ Revisamos:  python comprobar.py
 """
 
 # Escribimos TODO nuestro código debajo de esta línea
+#Requisito 1: paso 1: importar
+
+from pathlib import Path
+
+import pandas as pd
+
+#Requisito 1: paso 2: RUTA
+
+RUTA = Path(__file__).parent / "generacion_electrica_cr.csv"
+
+#Requisito 3: paso 3: cargar_datos(ruta)
+
+def cargar_datos(ruta):
+   try:
+      datos = pd.read_csv(ruta)
+      return datos
+   except FileNotFoundError:
+      print(f"No se encontró el archivo {ruta}")
+      return None
+
+#Requisito 3: paso 4: agregar_total(datos)
+
+def agregar_total(datos):
+   resultado = datos.copy()
+   resultado ["Energía_Total"] = (resultado["Energia_Punta"] + resultado["Energia_Valle"] + resultado["Energia_Noche"])
+   return resultado
+
+#Requisito 3: paso 5: preparar_datos() (sin parámetros)
+
+def preparar_datos():
+   datos = cargar_datos(RUTA)
+   if datos is None:
+      return None
+   return agregar_total(datos)
+
+#Pruebas
+
+if __name__ == "__main__":
+   tabla = preparar_datos()
+   if tabla is not None:
+      print(tabla.head())
+      mi_planta = tabla[(tabla["Planta"] == "Peñas Blancas") & (tabla["Año"] == 2023)]
+      print("Planta de Peñas Blancas en el año 2023:", len(mi_planta))

@@ -40,3 +40,63 @@ Revisamos:  python comprobar.py
 """
 
 # Escribimos TODO nuestro código debajo de esta línea
+
+#Requisito 4: resumen(datos)
+#Se importan los datos
+import pandas as pd
+
+from datos import preparar_datos
+
+# Se crea el diccionario de resumen(datos)
+
+def resumen(datos):
+     if len(datos) == 0:
+          return{"registros: 0,"
+               "plantas: 0,"
+               "total_gwh: 0.0,"
+               "porcentaje_hidrica: 0.0"}
+
+     total = datos["Energía_Total"].sum()
+     hidrico = datos[datos["Fuente"] == "Hídrica"]["Energía_Total"].sum()
+
+     return {"registros": len(datos),
+               "plantas": datos["Planta"].nunique(),
+               "total_gwh": float(round(total / 1000000, 1)),
+               "porcentaje_hidrica": float(round(hidrico / total * 100, 1))}
+     
+
+#Requisito 5: planta_record(datos, anio)
+
+def planta_record(datos, anio):
+     anio = datos[datos["Año"] == anio]
+     if len(anio) == 0:
+          return None
+
+     planta = anio.groupby ("Planta")["Energía_Total"].sum()
+     nombre_planta = planta.idxmax()
+     energia_planta = int(planta.max())
+     return (nombre_planta, energia_planta)
+
+#Pruebas
+if __name__ == "__main__":
+     tabla = preparar_datos()
+     if tabla is None:
+          print(f"No se cargó la tabla, intente de nuevo.")
+     else:
+          mi_planta = tabla[(tabla["Planta"] == "Peñas Blancas") & (tabla["Año"] == 2023)]
+          total_mi_planta = int(mi_planta["Energía_Total"].sum())
+          record_planta, record_total = planta_record(tabla, 2023)
+          print(f"Resumen completo de la tabla:", resumen(tabla))
+          print(f"Resumen de la tabla vacía:", resumen(tabla.iloc[0:0]))
+          print(f"Planta record del año 2023:", planta_record(tabla, 2023))
+          print(f"Planta record del año 1900:", planta_record(tabla, 1900))
+          print(f"Producción de Peñas Blancas en el año 2023 (KWh):", total_mi_planta)
+          print(f"Record del año 2023 (KWh):", record_total)
+          print(f"Energía faltante (GWh):", round((record_total - total_mi_planta) / 1000000, 1))
+          garabito = tabla[(tabla["Planta"] == "Garabito") & (tabla["Año"] == 2024)]
+          print("Garabito 2024 (GWh):", round(garabito["Energía_Total"].sum() / 1000000, 1))
+          suma_por_planta = tabla[tabla["Año"] == 2023].groupby("Planta")["Energía_Total"].sum()
+          ranking = suma_por_planta.sort_values(ascending=False)
+          puesto = list(ranking.index).index("Peñas Blancas") + 1
+          print("Puesto:", puesto, "de", len(ranking))
+          

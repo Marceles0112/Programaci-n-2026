@@ -34,3 +34,53 @@ Revisamos:  python comprobar.py
 """
 
 # Escribimos TODO nuestro código debajo de esta línea
+#Se importan matplotlib
+import matplotlib.pyplot as plt
+
+#Requisito 6: graficar_por_anio(datos, archivo, fuente=None)
+
+def graficar_por_anio(datos, archivo, fuente=None):
+  if fuente is not None:
+    datos = datos[datos["Fuente"] == fuente]
+    titulo = f"Energía total por año - Fuente {fuente}"
+  else:
+    titulo = "Energía total por año - Todas las fuentes"
+    
+  por_anio = datos.groupby("Año")["Energía_Total"].sum() / 1000000
+  
+  fig, ejes = plt.subplots()
+  ejes.plot(por_anio.index, por_anio.values, marker="o")
+  ejes.set_title(titulo)
+  ejes.set_xlabel("Año")
+  ejes.set_ylabel("Energía total (GWh)")
+  
+  fig.tight_layout()
+  fig.savefig(archivo)
+  return ejes
+
+#Pruebas
+if __name__ == "__main__":
+    from datos import preparar_datos
+    import os
+    
+    tabla = preparar_datos()
+    if tabla is None:
+      print(f"No se cargó la tabla.")
+    else:
+      hidrica = tabla[tabla["Fuente"] == "Hídrica"]
+      por_anio = hidrica.groupby("Año")["Energía_Total"].sum() / 1000000
+      print(por_anio.round(1))
+      
+      anio_bajo = por_anio.idxmin()
+      print("Año más bajo:", anio_bajo, round(por_anio.min(), 1), "GWh")
+      
+      ese_anio = hidrica[hidrica["Año"] == anio_bajo]
+      print("Filas:", len(ese_anio), "| Plantas:", ese_anio["Planta"].nunique())
+      
+      # Para comparar: filas y plantas de otro año
+      print(hidrica.groupby("Año").agg(filas=("Planta", "size"), plantas=("Planta", "nunique")))
+      graficar_por_anio(tabla, "grafico_todas.png")
+      graficar_por_anio(tabla, "grafico_fuente.png", "Hídrica")
+      plt.show()
+
+

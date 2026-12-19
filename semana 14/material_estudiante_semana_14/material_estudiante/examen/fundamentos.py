@@ -14,7 +14,7 @@ ORDEN QUE SUGERIMOS
 Contexto: la energía de las plantas se mide en kilovatios hora (kWh), pero los informes la
 presentan en gigavatios hora (GWh). 1 GWh equivale a un millón de kWh.
 
-REQUISITO 1 · a_gwh(kwh)
+REQUISITO 1 · a_gwh(kwh) #realizado
      Hacemos que reciba una cantidad de energía en kWh y devuelva cuántos GWh son, con un decimal.
      Esperamos: 4 562 000 kWh dan 4.6 GWh; cero kWh dan 0.0; 49 000 kWh dan 0.0 (menos de
      50 000 kWh no llega a 0.1 GWh).
@@ -37,9 +37,35 @@ Revisamos:  python comprobar.py
 
 # Escribimos TODO nuestro código debajo de esta línea
 
+#Requisito 1: conversión
+#1 GWh = 1 000 000 kWh (equivalencias, importante)
+
+def a_gwh(kwh):
+     return round(kwh / 1000000, 1)
+
+#Requisito 2: año minimo y máximo
+
+def pedir_anio(minimo, maximo):
+     while True:
+          anio_solicitado = input(f"Escriba un año entre {minimo} y {maximo}: ")
+          try:
+               anio_seleccionado = int(anio_solicitado)
+          except ValueError:
+               print(f"Dato incorrecto, no es un número entero. Intente nuevamente.")
+               continue
+          if minimo <= anio_seleccionado <= maximo:
+               return anio_seleccionado
+          print(f"El año debe de encontrarse entre {minimo} y {maximo}.")
 
 
-
+#TODO Aquí va el código de pruebas de este modulo
 if __name__ == "__main__":
-     pass
-     #TODO Aquí va el código de pruebas de este modulo
+     #prueba de conversiones
+     print(a_gwh(4562000), "GWh")
+     print(a_gwh(0), "GWh")
+     print(a_gwh(49000), "GWh")
+     print("Planta Peñas Blancas:", a_gwh(92452346), "GWh")
+     #prueba de año
+     anio_seleccionado = pedir_anio(2020, 2026)
+     print("Año valido:", anio_seleccionado)
+
