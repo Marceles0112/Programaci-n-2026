@@ -7,14 +7,14 @@ import pandas as pd
 
 # Parte 2: se crean las variables globales a utilizar, osea se definen las rutas que se van a utilizar a los largo del proyecto.
 CARPETA = Path(__file__).parent
-RUTA_SOLICITUDES = CARPETA / "solicitudes.csv" # Aquí están las socilitudes de vacaciones de los colaboradores, estas fueron realzadas durante este año.
-RUTA_COLABORADORES = CARPETA / "registro de colaboradores.csv"  # Aquí está el registro de solicitudes de cada colaborador
+RUTA_SOLICITUDES = CARPETA / "solicitudes.csv" # Aquí están las socilitudes de vacaciones de los colaboradores, estas fueron realizadas durante este año.
+RUTA_COLABORADORES = CARPETA / "registro de colaboradores.csv"  # Aquí está el registro de la información de cada colaborador
 RUTA_HISTORICO = CARPETA / "historico.csv" # Aquí están los registros históricos de vacaciones de cada colaborador, desde el año 2019
 SALDO_ALTO = 20   # días disponibles a partir de los cuales el saldo es alto
 SALDO_BAJO = 5    # días disponibles por debajo de los cuales el saldo es bajo
 
 def cargar_datos(ruta):
-    """Lee un CSV y devuelve la tabla. Si no existe, avisa y devuelve None."""
+    #Lee el CSV y devuelve la tabla. Si no existe la tabla, avisa y devuelve None.
     try:
         datos = pd.read_csv(ruta, sep=";", decimal=",")
         return datos
@@ -27,7 +27,7 @@ def cargar_datos(ruta):
 
 
 def limpiar_solicitudes(df):
-    """Hace una COPIA, quita duplicados y convierte fechas y números."""
+    #Hace una copia limpia de los datos, elimina los datos duplicados y hace una conversión de fechas y números.
     copia = df.drop_duplicates(subset="ID de solicitud").copy()
     # Conversión 1: texto a fecha
     for columna in ["Fecha de inicio", "Fecha de fin", "Fecha de solicitud"]:
@@ -38,7 +38,9 @@ def limpiar_solicitudes(df):
 
 
 def agregar_alerta(df):
-    """Hace una COPIA de colaboradores y crea la columna "Alerta" según los días disponibles."""
+    #Hace una COPIA de colaboradores y crea la columna "Alerta" según los días disponibles. 
+    # (Esta columna funciona para conocer quienes tienen más días de vacaciones disponibles y quienes no)
+    # Se trabaja sobre la copia limpia de los datos por mayor seguridad.
     copia = df.copy()
     alertas = []
     for dias in copia["Días disponibles 2026"]:
@@ -53,7 +55,7 @@ def agregar_alerta(df):
 
 
 def preparar_datos():
-    """Devuelve (solicitudes, colaboradores, historico) listos, o None si algo falló."""
+    #Devuelve (solicitudes, colaboradores, historico) listos, o None si algo falló.
     solicitudes = cargar_datos(RUTA_SOLICITUDES)
     colaboradores = cargar_datos(RUTA_COLABORADORES)
     historico = cargar_datos(RUTA_HISTORICO)
