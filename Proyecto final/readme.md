@@ -1,12 +1,12 @@
 # Análisis de ausencias y saldos de vacaciones
 
-Proyecto final del curso **Fundamentos de Python** (Prof. Andrés Mena A.), desarrollado con la metodología **IteraFlex**.
+Proyecto final del curso **Fundamentos de Python** (Prof. Andrés Mena A.).
 
 **Autora:** María Celeste Madrigal Vargas
 
 ## Descripción
 
-Herramienta en Python que procesa los registros de solicitudes de ausencia y los saldos de vacaciones de los colaboradores de una empresa, y genera indicadores, alertas y gráficos para Recursos Humanos y los líderes de área.
+Herramienta en Python que procesa los registros de solicitudes de ausencia y los saldos de vacaciones de los colaboradores de la empresa, y genera indicadores, alertas y gráficos para Recursos Humanos y los líderes de área.
 
 Responde preguntas como:
 
@@ -79,7 +79,9 @@ Se muestra un menú. Escriba el número de la opción y presione Enter. Con `0` 
 Si se escribe un dato inválido (por ejemplo, letras donde va un número), el programa avisa y vuelve al menú.
 
 ### Dashboard 
-python -m streamlit run dashboard.py (esto se corre en la terminal, para acceder al dashboards)
+Paso 1: Escribir en la terminal cd "Proyecto final"
+Paso 2: Escribir py -m streamlit run dashboard.py en la terminal, presionar Enter para abrir el dashboard
+
 
 Se abre en el navegador, con filtros por año y departamento, indicadores, gráficos, tablas y un buscador de colaboradores. Funciona de forma local: los datos no salen del computador.
 
